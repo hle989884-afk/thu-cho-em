@@ -138,6 +138,7 @@ footer{position:relative;z-index:4;text-align:center;color:#786a56;font-size:9px
 <div class="film-burn" id="filmBurn"></div>
 <footer>HOÀNG VŨ — TÚ ANH · 31.12.2026</footer>
 </div>
+<audio id="backgroundMusic" loop preload="auto"><source src="./in-love.mp3" type="audio/mpeg"></audio>
 <script>
 "use strict";
 const CONFIG={NEW_YEAR_LABEL:"2027",PREVIOUS_YEAR_LABEL:"2026",SENDER_NAME:"Hoàng Vũ",RECIPIENT_NAME:"Tú Anh",LETTER_DATE:"31.12.2026",SOUND_ENABLED_BY_DEFAULT:false,TRANSITION_DURATION:800,MAX_SELECTED_WISHES:3,ENABLE_FILM_GRAIN:true,ENABLE_PARTICLES:true,ENABLE_AUDIO:true};
@@ -213,6 +214,6 @@ function stopFireworks(){if(raf!==null){cancelAnimationFrame(raf);raf=null}const
 document.addEventListener("visibilitychange",()=>{if(document.hidden)stopFireworks();else if(current==="finale")startFireworks()});
 renderWishes();
 </script>
-<audio id="backgroundMusic" loop preload="auto"><source src="./in-love.mp3" type="audio/mpeg"></audio>
+
 </body>
 </html>
