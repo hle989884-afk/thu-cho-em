@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17130f">
+<title>The Last Letter of 2026 — Hoàng Vũ gửi Tú Anh</title>
+<style>
+:root{--film-black:#14110f;--deep-sepia:#241d18;--aged-ivory:#f4efe6;--warm-paper:#e8dcc7;--antique-gold:#c8a464;--champagne-gold:#e5d2a3;--wax-crimson:#7a2323;--muted-ink:#675548;--site-background:#14110f;--site-primary:#241d18;--site-secondary:#e8dcc7;--site-on-primary:#f4efe6;--site-on-secondary:#241d18;--site-on-background:#f4efe6;--site-font-body:"Be Vietnam Pro",Georgia,serif;--site-font-heading:"Cormorant Garamond",Georgia,serif;--site-heading-scale:1;--site-spacing-scale:1;--site-radius-scale:1;--site-decoration-opacity:1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--film-black);color:var(--aged-ivory);font-family:var(--site-font-body);min-height:100vh}button{font:inherit}button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--champagne-gold);outline-offset:4px}
+#app{min-height:100vh;width:100%;background-color:var(--site-background);color:var(--site-on-background);position:relative;overflow:hidden;border-radius:0}
+.grain{pointer-events:none;position:fixed;inset:0;z-index:20;opacity:calc(.13 * var(--site-decoration-opacity));background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.4'/%3E%3C/svg%3E");mix-blend-mode:screen}
+.vignette{pointer-events:none;position:fixed;inset:0;z-index:2;opacity:var(--site-decoration-opacity);background:radial-gradient(ellipse at center,transparent 40%,rgba(0,0,0,.62) 100%)}
+.dust{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:1;opacity:var(--site-decoration-opacity)}.dust i{position:absolute;width:3px;height:3px;border-radius:50%;background:#e7c98a;opacity:.45;animation:float 15s linear infinite}.dust i:nth-child(1){left:8%;top:90%;animation-delay:-2s}.dust i:nth-child(2){left:23%;top:72%;animation-delay:-8s}.dust i:nth-child(3){left:46%;top:98%;animation-delay:-4s}.dust i:nth-child(4){left:67%;top:84%;animation-delay:-11s}.dust i:nth-child(5){left:88%;top:91%;animation-delay:-6s}.dust i:nth-child(6){left:77%;top:55%;animation-delay:-13s}
+@keyframes float{to{transform:translate3d(12px,-110vh,0);opacity:0}}@keyframes fall{0%{transform:translateY(-65vh) rotate(-12deg);opacity:0}75%{transform:translateY(10px) rotate(2deg);opacity:1}88%{transform:translateY(-7px) rotate(-1deg)}100%{transform:translateY(0) rotate(0)}}
+@keyframes appear{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}@keyframes burn{0%{opacity:0;transform:scaleX(.1)}35%{opacity:.9}100%{opacity:0;transform:scaleX(1.5)}}@keyframes pulse{50%{box-shadow:0 0 35px #c8a46455,0 0 0 8px #c8a46410}}
+header{position:fixed;top:0;left:0;right:0;z-index:15;display:flex;justify-content:space-between;align-items:center;padding:18px clamp(18px,5vw,64px);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#c7b79c;pointer-events:none}header>*{pointer-events:auto}.brand{display:flex;align-items:center;gap:10px}.brand-mark{width:7px;height:7px;border-radius:50%;background:var(--antique-gold);box-shadow:0 0 10px #c8a464}
+.controls{display:flex;gap:9px;align-items:center}.small-btn,.ghost-btn,.primary-btn{border:1px solid #a58a5a66;background:#211b16;color:#e9d9b8;padding:10px 14px;letter-spacing:.08em;font-size:10px;text-transform:uppercase;cursor:pointer;transition:.25s}.small-btn:hover,.ghost-btn:hover,.primary-btn:hover{background:#3a2b1e;border-color:var(--antique-gold)}.primary-btn{background:var(--antique-gold);color:#21180f;border-color:var(--antique-gold);font-weight:700}.primary-btn:hover{background:var(--champagne-gold)}
+.scene{position:relative;z-index:3;min-height:100svh;display:none;align-items:center;justify-content:center;padding:100px 22px 64px;animation:appear .8s ease both}.scene.active{display:flex}.eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--antique-gold);text-align:center}.display{font-family:var(--site-font-heading);font-weight:400;letter-spacing:.01em}.muted{color:#b8a68c}
+#entrance{flex-direction:column;text-align:center;gap:26px}.intro-title{font-size:clamp(34px,6vw,68px);line-height:1.02;margin:0;color:#f0e2c8}.intro-sub{font-family:var(--site-font-heading);font-style:italic;color:#bba98d;font-size:clamp(16px,2vw,22px);margin:0}
+.envelope-wrap{perspective:1200px;margin:14px auto 0;animation:fall 1.6s cubic-bezier(.2,.8,.2,1) both}.envelope{position:relative;width:min(78vw,390px);height:245px;border:1px solid #c4a978;background:linear-gradient(135deg,#eee2cd,#d8c7a9);color:#4b3828;box-shadow:0 30px 75px #0009;cursor:pointer;transform-style:preserve-3d;transition:transform .7s}.envelope:hover{transform:translateY(-5px) rotate(-1deg)}.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49.5%,#bba783 50%,transparent 50.5%),linear-gradient(35deg,transparent 49.5%,#bba783 50%,transparent 50.5%);opacity:.55}.env-top{position:absolute;inset:0 0 auto;height:55%;background:linear-gradient(180deg,#f4ead8,#e5d6bd);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:3;border-bottom:1px solid #bda77f}.env-label{position:absolute;left:26px;top:24px;text-align:left;font:12px/1.7 Georgia,serif;z-index:4}.env-label strong{display:block;font-size:14px;letter-spacing:.02em}.stamp{position:absolute;right:23px;top:19px;width:45px;height:54px;border:1px dashed #856c4d;display:grid;place-items:center;font-size:20px;z-index:4;transform:rotate(5deg)}.wax{position:absolute;z-index:5;left:50%;top:54%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#a94b42,#681c1d 70%);color:#e5c99a;border:2px solid #9e5b4b;box-shadow:0 3px 9px #34201688;font-family:Georgia;font-size:20px;transition:.6s}.envelope.open .env-top{transform:rotateX(180deg);z-index:1}.envelope.open .wax{opacity:0;transform:translate(-50%,-50%) scale(1.8)}.env-bottom{position:absolute;bottom:16px;left:0;right:0;font:italic 12px Georgia;color:#7b674d;z-index:4}
+.open-hint{color:#a9987e;font-size:11px;letter-spacing:.12em}.skip{margin-top:8px}
+#letter-scene{align-items:flex-start}.paper{width:min(100%,820px);background:var(--warm-paper);color:#3d3025;padding:clamp(26px,6vw,74px) clamp(22px,8vw,92px);position:relative;box-shadow:0 35px 100px #0008;border:1px solid #c5b18e;min-height:65vh}.paper:before{content:"";position:absolute;inset:10px;border:1px solid #b7a27d55;pointer-events:none}.paper-head{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid #9d886855;padding-bottom:16px;margin-bottom:30px;font-size:9px;letter-spacing:.22em;color:#79644d;text-transform:uppercase}.letter-title{font-size:clamp(36px,5vw,58px);line-height:1;margin:0 0 8px}.letter-date{font:italic 15px var(--site-font-heading);color:#8b7051;margin:0 0 34px}.letter-body{font:17px/1.95 Georgia,"Times New Roman",serif;white-space:pre-wrap;min-height:300px}.letter-body p{margin:0 0 1.1em}.letter-body .heartline{font-family:var(--site-font-heading);font-size:clamp(25px,4vw,36px);line-height:1.35;color:#96723d;text-align:center;margin:1.7em 0;padding:22px 0;border-top:1px solid #b69b6a66;border-bottom:1px solid #b69b6a66}.signature{font-family:var(--site-font-heading);font-style:italic;font-size:27px;text-align:right;margin-top:20px}.paper-actions{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:34px}.progress{height:2px;background:#b9a98f;margin:20px 0 0}.progress span{display:block;width:0;height:100%;background:#98733f;transition:width .15s}
+.scene-inner{width:min(1100px,100%)}.scene-heading{text-align:center;margin-bottom:40px}.scene-heading h2{font-size:clamp(38px,6vw,64px);margin:12px 0;color:#f0e4d0}.scene-heading p{font:italic 17px var(--site-font-heading);color:#b7a589}
+.reel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:18px 0;position:relative}.reel:before,.reel:after{content:"";height:12px;position:absolute;left:0;right:0;background:radial-gradient(circle,#14110f 4px,transparent 4.5px) 0 0/28px 12px repeat-x;opacity:.85}.reel:before{top:0}.reel:after{bottom:0}.frame{padding:10px 10px 14px;background:#262019;border:1px solid #66533a;cursor:pointer;transition:.3s;min-width:0}.frame:hover,.frame:focus-visible{transform:translateY(-7px) rotate(-1deg);border-color:var(--antique-gold)}.frame-art{height:190px;position:relative;overflow:hidden;background:#6d5036}.frame-art svg{width:100%;height:100%;display:block}.frame small{display:block;color:#bca77e;font-size:9px;letter-spacing:.2em;margin:10px 0 4px}.frame strong{font:italic 18px var(--site-font-heading);font-weight:400}.reel-nav{display:flex;justify-content:center;gap:12px;margin-top:28px}
+.wishes-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.wish{position:relative;min-height:190px;padding:24px 20px;text-align:left;background:linear-gradient(145deg,#eee2cb,#d7c4a3);color:#463526;border:1px solid #b69b6c;box-shadow:0 12px 25px #0003;cursor:pointer;transition:.25s}.wish:hover{transform:translateY(-5px) rotate(-1deg)}.wish.selected{outline:2px solid var(--antique-gold);outline-offset:4px;transform:translateY(-4px)}.wish .num{font-size:9px;letter-spacing:.2em;color:#8b6e46}.wish h3{font:italic 27px var(--site-font-heading);font-weight:500;margin:13px 0 8px}.wish p{font:14px/1.65 Georgia,serif;margin:0}.wish .stampmark{position:absolute;right:12px;bottom:10px;border:1px solid #8b4c3d;color:#8b4c3d;padding:4px 7px;font-size:9px;letter-spacing:.12em;transform:rotate(-12deg);opacity:0}.wish.selected .stampmark{opacity:1}.wish-count{text-align:center;color:#c9b894;font-size:12px;margin:25px 0}.keepsake{margin:24px auto 0;max-width:720px;border:1px solid #8c7148;background:#211a14;padding:20px}.keepsake h3{font:italic 24px var(--site-font-heading);text-align:center;color:#d5bd8c;margin:0 0 12px}.keepsake-list{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;color:#d8c7a7;font:italic 15px var(--site-font-heading)}.validation{min-height:20px;text-align:center;color:#e0aa91;font-size:12px}
+#finale{text-align:center;overflow:hidden}.finale-content{position:relative;z-index:2}.finale-kicker{letter-spacing:.35em;font-size:10px;color:var(--antique-gold)}.finale-title{font-size:clamp(58px,12vw,142px);line-height:.76;margin:30px 0 20px;color:#f2e5ce;text-shadow:0 5px 35px #c8a46422}.finale-title span{display:block;font-size:.55em;color:var(--antique-gold);margin-top:22px;letter-spacing:.12em}.finale-message{font:italic clamp(18px,2.6vw,25px)/1.65 var(--site-font-heading);color:#d4c3a5}.finale-wish{font:italic clamp(22px,3.2vw,34px) var(--site-font-heading);color:#e8d5ad;margin:30px 0}.finale-sign{font:italic 24px var(--site-font-heading);color:#d2bd93;margin:32px 0}.fireworks{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.8}
+.modal{position:fixed;inset:0;z-index:30;background:#090706e8;display:none;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.modal-card{max-width:650px;width:100%;background:#e7dac2;color:#433326;padding:16px;border:1px solid #c4a56d;box-shadow:0 20px 80px #0009}.modal-card .frame-art{height:min(50vh,360px)}.modal-card p{font:italic 24px var(--site-font-heading);text-align:center}.modal-close{display:block;margin:12px auto 0}
+.film-burn{position:fixed;inset:0;z-index:25;pointer-events:none;opacity:0;background:linear-gradient(90deg,transparent,#e5b65a88,#fff0c6aa,#9b4c2588,transparent);filter:blur(12px)}.film-burn.go{animation:burn .8s ease both}
+footer{position:relative;z-index:4;text-align:center;color:#786a56;font-size:9px;letter-spacing:.2em;padding:18px}
+@media(max-width:760px){header{padding:13px 15px}.brand{font-size:8px}.controls{gap:5px}.small-btn{padding:8px;font-size:8px}.scene{padding:86px 14px 42px}.envelope{height:220px}.paper{padding:27px 22px}.paper-head{font-size:8px}.letter-body{font-size:15px;line-height:1.85}.reel{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.frame-art{height:150px}.wishes-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.wish{padding:18px 14px;min-height:180px}.wish h3{font-size:23px}.wish p{font-size:13px}.scene-heading{margin-bottom:26px}}
+@media(max-width:420px){.brand{display:none}.controls{margin-left:auto}.wishes-grid{grid-template-columns:1fr 1fr}.wish{min-height:190px}.paper-actions{flex-direction:column}.paper-actions button{width:100%}.intro-title{font-size:38px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+/* ===== MOBILE READING IMPROVEMENTS ===== */
+@media (max-width: 768px) {
+  * { -webkit-tap-highlight-color: transparent; }
+  body { overflow-x: hidden; }
+  header { padding: 11px 12px; gap: 8px; font-size: 8px; letter-spacing: .1em; }
+  .brand { gap: 6px; white-space: nowrap; }
+  .controls { gap: 6px; }
+  .small-btn, .ghost-btn, .primary-btn { padding: 9px 10px; font-size: 8px; letter-spacing: .04em; }
+  .scene { min-height: 100svh; padding: 82px 14px 36px; }
+  #entrance { gap: 20px; }
+  .intro-title { font-size: clamp(35px, 10vw, 52px); line-height: 1.08; }
+  .intro-sub { font-size: 18px; line-height: 1.5; }
+  .envelope { width: min(88vw, 360px); height: 220px; }
+  .env-label { left: 18px; top: 18px; font-size: 11px; }
+  .stamp { right: 17px; top: 16px; }
+  #letter-scene { padding: 76px 10px 30px; }
+  .paper { width: 100%; min-height: 0; padding: 27px 20px; }
+  .paper:before { inset: 7px; }
+  .paper-head { font-size: 8px; letter-spacing: .12em; margin-bottom: 22px; }
+  .letter-title { font-size: clamp(34px, 9vw, 48px); }
+  .letter-date { margin-bottom: 24px; }
+  .letter-body { font-size: 16px; line-height: 1.9; overflow-wrap: anywhere; }
+  .letter-body p { margin-bottom: 1.15em; }
+  .letter-body .heartline { font-size: 27px; padding: 17px 0; }
+  .signature { font-size: 28px; }
+  .paper-actions { flex-direction: column; align-items: stretch; gap: 9px; }
+  .paper-actions button { width: 100%; }
+  .scene-heading { margin-bottom: 25px; }
+  .reel { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .frame-art { height: 145px; }
+  .wishes-grid { grid-template-columns: 1fr; gap: 12px; }
+  .wish { min-height: 150px; }
+  .final-title { font-size: clamp(48px, 14vw, 78px); }
+  button { min-height: 42px; touch-action: manipulation; }
+}
+@media (max-width: 390px) {
+  header { padding: 9px 8px; }
+  .brand { font-size: 7px; }
+  .small-btn { padding: 8px 7px; font-size: 7px; }
+  .paper { padding: 23px 15px; }
+  .letter-body { font-size: 15px; line-height: 1.85; }
+  .frame-art { height: 125px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+</style>
+</head>
+<body>
+<div id="app">
+<div class="grain"></div><div class="vignette"></div>
+<div class="dust" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<header><div class="brand"><span class="brand-mark"></span> THE LAST LETTER <span>·</span> 2026</div><div class="controls"><button class="small-btn" id="skipIntro">Bỏ qua mở đầu</button><button class="small-btn" id="soundToggle" aria-pressed="false">♫ Nhạc: Tắt</button></div></header>
+<main>
+<section class="scene active" id="entrance" aria-label="Phong thư mở đầu">
+<div class="eyebrow">A LETTER FROM ANOTHER YEAR</div>
+<h1 class="display intro-title">Lá thư cuối cùng<br>của năm 2026</h1>
+<p class="intro-sub">Some moments fade. Some feelings stay forever.</p>
+<div class="envelope-wrap"><button class="envelope" id="envelope" aria-label="Mở phong thư gửi Tú Anh">
+<div class="env-label">From:<strong>Hoàng Vũ</strong><br>To:<strong>Tú Anh</strong></div><div class="stamp">✦<br><small>2026</small></div><div class="wax">H</div><div class="env-bottom">31 · XII · MMXXVI</div><div class="env-top"></div>
+</button></div>
+<div class="open-hint">CHẠM VÀO PHONG THƯ ĐỂ MỞ</div><button class="primary-btn" id="openLetter">Mở thư</button>
+</section>
+<section class="scene" id="letter-scene" aria-label="Lá thư">
+<article class="paper">
+<div class="paper-head"><span>CHAPTER I — THE LETTER</span><span>31.12.2026</span></div>
+<h2 class="display letter-title">Gửi em, Tú Anh.</h2><p class="letter-date">31.12.2026 – Những dòng cuối cùng của một năm.</p>
+<div class="letter-body" id="letterBody" aria-live="polite"></div>
+<div class="progress" aria-label="Tiến độ đọc thư"><span id="readProgress"></span></div>
+<div class="paper-actions"><button class="ghost-btn" id="showAll">Hiện toàn bộ thư</button><button class="ghost-btn" id="reread">Đọc lại thư</button><button class="primary-btn" id="toMemories">Giữ lại những điều đẹp nhất →</button></div>
+</article>
+</section>
+<section class="scene" id="memories" aria-label="Những thước phim còn mãi">
+<div class="scene-inner">
+<div class="scene-heading"><div class="eyebrow">CHAPTER II — MEMORIES</div><h2 class="display">Những thước phim còn mãi</h2><p>Đôi khi, điều đẹp nhất chỉ là những khoảnh khắc bình dị.</p></div>
+<div class="reel" id="reel">
+<div class="frame" tabindex="0" role="button" data-caption="Những ngày bình yên"><div class="frame-art"><svg viewBox="0 0 240 190" aria-hidden="true"><defs><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#d9a76c"/><stop offset="1" stop-color="#4a3026"/></linearGradient></defs><rect width="240" height="190" fill="url(#sun)"/><circle cx="166" cy="72" r="35" fill="#f4d79a" opacity=".8"/><path d="M0 145 Q70 95 120 145 T240 130 V190 H0" fill="#49372d"/><path d="M25 0 V190 M35 0 V190 M0 30 H95 M0 95 H95" stroke="#2b211b" stroke-width="9"/><path d="M100 0 V190" stroke="#eacb98" stroke-width="3" opacity=".5"/></svg></div><small>FRAME 01</small><strong>Những ngày bình yên</strong></div>
+<div class="frame" tabindex="0" role="button" data-caption="Những cuộc hành trình"><div class="frame-art"><svg viewBox="0 0 240 190" aria-hidden="true"><defs><linearGradient id="street" x2="0" y2="1"><stop stop-color="#e0b77b"/><stop offset="1" stop-color="#57402e"/></linearGradient></defs><rect width="240" height="190" fill="url(#street)"/><circle cx="52" cy="42" r="25" fill="#f4d99f"/><path d="M0 95 L70 65 L170 65 L240 95 V190 H0" fill="#6c5038"/><path d="M70 65 L115 190 M170 65 L125 190" stroke="#d1ad7b" stroke-width="2"/><path d="M0 95 L70 65 V0 H0 M240 95 L170 65 V0 H240" fill="#392c23"/><path d="M18 110 H55 M188 110 H220" stroke="#e4c58c" stroke-width="5"/></svg></div><small>FRAME 02</small><strong>Những cuộc hành trình</strong></div>
+<div class="frame" tabindex="0" role="button" data-caption="Những điều nhỏ bé"><div class="frame-art"><svg viewBox="0 0 240 190" aria-hidden="true"><rect width="240" height="190" fill="#8c6c4e"/><rect x="0" y="0" width="240" height="190" fill="#b58c60" opacity=".25"/><path d="M20 35 H220 V150 H20Z" fill="#d8c19b"/><path d="M20 35 L120 10 L220 35" fill="#4d3829"/><rect x="38" y="52" width="90" height="70" fill="#5b4532"/><path d="M40 54 L125 54 L125 120 L40 120" fill="#d9a96e"/><ellipse cx="170" cy="128" rx="39" ry="12" fill="#3a2a20"/><path d="M137 89 Q170 70 203 89 L195 126 Q170 143 145 126Z" fill="#eee0c5"/><ellipse cx="170" cy="89" rx="33" ry="12" fill="#69472e"/><ellipse cx="170" cy="89" rx="24" ry="7" fill="#3a261c"/></svg></div><small>FRAME 03</small><strong>Những điều nhỏ bé</strong></div>
+<div class="frame" tabindex="0" role="button" data-caption="Những ước mơ phía trước"><div class="frame-art"><svg viewBox="0 0 240 190" aria-hidden="true"><defs><linearGradient id="night" x2="0" y2="1"><stop stop-color="#252b36"/><stop offset="1" stop-color="#6a4d3a"/></linearGradient></defs><rect width="240" height="190" fill="url(#night)"/><g fill="#f2d9a5"><circle cx="35" cy="33" r="2"/><circle cx="75" cy="55" r="1.5"/><circle cx="112" cy="24" r="2"/><circle cx="160" cy="46" r="1.5"/><circle cx="204" cy="25" r="2"/><circle cx="185" cy="82" r="1.4"/><circle cx="55" cy="88" r="1.4"/></g><path d="M0 150 Q55 110 110 145 T240 130 V190 H0" fill="#1b1d22"/><path d="M15 160 L45 120 L65 160 M180 150 L207 105 L235 150" fill="#34312e"/></svg></div><small>FRAME 04</small><strong>Những ước mơ phía trước</strong></div>
+</div>
+<div class="reel-nav"><button class="ghost-btn" id="backLetter">← Trở lại lá thư</button><button class="primary-btn" id="toWishes">Gửi điều ước →</button></div>
+</div>
+</section>
+<section class="scene" id="wishes" aria-label="Điều ước gửi đến tương lai">
+<div class="scene-inner">
+<div class="scene-heading"><div class="eyebrow">CHAPTER III — WISHES</div><h2 class="display">Điều ước gửi đến tương lai</h2><p>Chọn tối đa ba điều em muốn mang theo trong năm mới.</p></div>
+<div class="wishes-grid" id="wishesGrid">
+<button class="wish" data-id="Bình an"><span class="num">WISH 01</span><h3>Bình an</h3><p>Chúc những ngày phía trước luôn đủ dịu dàng và bình yên.</p><span class="stampmark">ĐÃ CHỌN</span></button>
+<button class="wish" data-id="Rực rỡ"><span class="num">WISH 02</span><h3>Rực rỡ</h3><p>Chúc những ước mơ được nở hoa theo cách đẹp nhất.</p><span class="stampmark">ĐÃ CHỌN</span></button>
+<button class="wish" data-id="Du hành"><span class="num">WISH 03</span><h3>Du hành</h3><p>Chúc mỗi hành trình mới đều mang đến một điều đáng nhớ.</p><span class="stampmark">ĐÃ CHỌN</span></button>
+<button class="wish" data-id="May mắn"><span class="num">WISH 04</span><h3>May mắn</h3><p>Chúc những cơ hội tốt đẹp luôn tìm đến đúng lúc.</p><span class="stampmark">ĐÃ CHỌN</span></button>
+<button class="wish" data-id="Hạnh phúc"><span class="num">WISH 05</span><h3>Hạnh phúc</h3><p>Chúc mỗi ngày đều có một lý do nhỏ để mỉm cười.</p><span class="stampmark">ĐÃ CHỌN</span></button>
+<button class="wish" data-id="Can đảm"><span class="num">WISH 06</span><h3>Can đảm</h3><p>Chúc Tú Anh luôn đủ mạnh mẽ để lựa chọn điều mình yêu.</p><span class="stampmark">ĐÃ CHỌN</span></button>
+</div>
+<div class="wish-count" id="wishCount" aria-live="polite">Đã chọn 0 / 3 điều ước</div>
+<div class="keepsake"><h3>Cuốn sổ điều ước</h3><div class="keepsake-list" id="keepsakeList">Những điều em chọn sẽ được lưu giữ ở đây.</div></div>
+<p class="validation" id="wishError" aria-live="polite"></p>
+<div class="reel-nav"><button class="ghost-btn" id="backMemories">← Những thước phim</button><button class="primary-btn" id="sealWishes">Niêm phong điều ước</button></div>
+</div>
+</section>
+<section class="scene" id="finale" aria-label="Chúc mừng năm mới 2027">
+<canvas class="fireworks" id="fireworks"></canvas>
+<div class="finale-content">
+<div class="finale-kicker">CHAPTER IV — THE FINALE</div>
+<h2 class="display finale-title">HAPPY<br>NEW YEAR<span>2027</span></h2>
+<p class="finale-message">Chúc Tú Anh một năm mới<br>bình an, rực rỡ<br>và ngập tràn những điều tốt đẹp.</p>
+<p class="finale-wish">“Anh mong em có được tất cả.”</p>
+<div class="keepsake"><h3>Những điều ước được gửi đến tương lai</h3><div class="keepsake-list" id="finalWishes"></div></div>
+<div class="finale-sign">With love,<br><strong>Hoàng Vũ</strong></div>
+<div class="reel-nav"><button class="ghost-btn" id="restart">Đọc lại từ đầu</button><button class="primary-btn" id="reviewWishes">Xem lại điều ước</button></div>
+</div>
+</section>
+</main>
+<div class="film-burn" id="filmBurn"></div>
+<div class="modal" id="frameModal" role="dialog" aria-modal="true" aria-label="Khung phim phóng to"><div class="modal-card"><div class="frame-art" id="modalArt"></div><p id="modalCaption"></p><button class="ghost-btn modal-close" id="closeModal">Đóng</button></div></div>
+<footer>HOÀNG VŨ — TÚ ANH · 31.12.2026</footer>
+</div>
+<script>
+"use strict";
+const CONFIG={NEW_YEAR_LABEL:"2027",PREVIOUS_YEAR_LABEL:"2026",SENDER_NAME:"Hoàng Vũ",RECIPIENT_NAME:"Tú Anh",LETTER_DATE:"31.12.2026",SOUND_ENABLED_BY_DEFAULT:false,TRANSITION_DURATION:800,MAX_SELECTED_WISHES:3,ENABLE_FILM_GRAIN:true,ENABLE_PARTICLES:true,ENABLE_AUDIO:true};
+const LETTER=[
+["p","Em à,"],
+["p","Vậy là chúng ta lại đi đến những ngày cuối cùng của năm 2026. Một năm nữa sắp sửa khép lại, mang theo những tháng ngày đã qua, những câu chuyện còn dang dở, những niềm vui từng khiến ta mỉm cười và cả những khoảnh khắc mà có lẽ, sau này khi nhớ lại, ta sẽ bất giác thấy lòng mình dịu đi."],
+["p","Giữa dòng chảy vội vã của thời gian, anh muốn dành những giây phút cuối cùng của năm để viết cho em vài dòng. Không phải vì có một dịp đặc biệt nào cần phải nói những lời hoa mỹ, mà đơn giản là anh muốn em biết rằng: sự hiện diện của em đã khiến năm 2026 của anh trở nên đặc biệt hơn rất nhiều."],
+["p","Anh chẳng biết phải dùng bao nhiêu con chữ mới có thể kể hết những điều mình cảm nhận. Có những ngày bình thường bỗng trở nên đáng nhớ chỉ vì có em trong đó. Có những câu chuyện tưởng chừng chẳng có gì đặc biệt, vậy mà anh vẫn muốn lưu giữ thật lâu. Và có lẽ, điều đáng quý nhất trong một năm dài rộng chính là giữa hàng triệu cuộc gặp gỡ ngoài kia, anh đã có cơ hội gặp em, thương em và gọi em bằng hai tiếng thân thuộc: người yêu."],
+["p","Cảm ơn em vì đã cùng anh đi qua một phần thanh xuân này. Cảm ơn những dịu dàng, những quan tâm, những lần em kiên nhẫn và cả những điều nhỏ bé mà đôi khi anh chưa kịp nhận ra. Anh biết rằng chẳng có tình yêu nào chỉ được dệt nên bằng những ngày nắng đẹp. Sẽ có những lúc chúng ta chẳng hiểu nhau, có những lần vô tình làm đối phương buồn lòng, có những khoảng lặng mà cả hai đều chẳng biết phải bắt đầu từ đâu. Nhưng anh mong rằng, sau tất cả, chúng ta vẫn đủ bao dung để lắng nghe, đủ chân thành để thấu hiểu và đủ thương yêu để cùng nhau trưởng thành."],
+["p","Anh không dám hứa rằng mình sẽ khiến mọi ngày của em đều rực rỡ, bởi cuộc đời vốn chẳng phải lúc nào cũng chiều lòng người. Nhưng anh mong mình có thể là một người đồng hành đủ chân thành, để những ngày giông gió của em không còn quá đỗi chênh vênh, để khi mỏi mệt, em vẫn biết rằng có một người luôn mong em được bình yên."],
+["p","Và Tú Anh à, bước sang năm 2027, anh có một điều ước dành riêng cho em."],
+["heart","Anh mong em có được tất cả."],
+["p","Mong em có được những ước mơ mà em hằng ấp ủ, những thành công mà em đã nỗ lực đánh đổi bằng biết bao ngày tháng cố gắng. Mong em có được một tương lai thật rộng mở, những cơ hội thật đẹp, những người bạn thật lòng và một cuộc đời đủ đầy những điều em xứng đáng nhận lấy."],
+["p","Mong những cánh cửa em từng ngỡ chẳng thể mở sẽ có ngày rộng mở trước mắt em. Mong những điều em từng âm thầm cầu nguyện sẽ dần trở thành hiện thực. Mong em có đủ sức khỏe để đi thật xa, đủ bản lĩnh để vượt qua những thử thách, đủ may mắn để gặp được những điều tốt đẹp và đủ bình yên để tận hưởng tất cả những gì mình đã có."],
+["p","Anh mong em được yêu thương thật nhiều, không chỉ bởi anh, mà còn bởi gia đình, bạn bè và cả cuộc đời rộng lớn này. Mong em không phải đánh mất chính mình để đổi lấy sự công nhận của bất kỳ ai. Mong em luôn có quyền lựa chọn con đường mình muốn đi, được sống cuộc đời mình hằng mong ước và được hạnh phúc theo cách riêng của em."],
+["p","Nếu cuộc đời là một bầu trời rộng lớn, anh mong em sẽ có cả bầu trời để tự do bay lượn. Nếu cuộc đời là một hành trình dài, anh mong mỗi bước chân em đặt xuống đều dẫn đến những miền đất tốt đẹp. Và nếu hạnh phúc là một món quà, anh mong em sẽ nhận được món quà ấy trong từng ngày bình dị nhất."],
+["p","Còn về chúng ta, anh hy vọng năm mới sẽ không chỉ là sự tiếp nối của những ngày tháng cũ, mà còn là khởi đầu cho thật nhiều kỷ niệm đẹp hơn. Mong rằng chúng ta sẽ cùng nhau chứng kiến sự trưởng thành của đối phương, cùng nhìn thấy những ước mơ của nhau thành hình và vẫn có thể nắm tay nhau qua những mùa thời gian kế tiếp."],
+["p","Anh chẳng biết tương lai sẽ viết tiếp câu chuyện của chúng ta bằng những gam màu nào. Nhưng anh hy vọng, dù năm tháng có đổi thay, chúng ta vẫn sẽ dành cho nhau sự chân thành như những ngày đầu."],
+["p","Cuối cùng, cảm ơn em vì đã là một phần trong năm 2026 của anh. Cảm ơn vì đã khiến một năm tưởng chừng chỉ có những ngày tháng trôi qua trở thành một năm có những điều để thương, để nhớ và để mong chờ."],
+["p","Chúc em, Tú Anh, có được tất cả những gì em mong muốn, tất cả những gì em xứng đáng và cả những điều tốt đẹp mà em chưa từng nghĩ mình sẽ có."],
+["p","Mong năm tháng dịu dàng với em. Mong thế giới rộng lớn ngoài kia không làm phai đi ánh sáng trong đôi mắt em. Và mong rằng, khi nhìn lại những năm tháng đã qua, em sẽ luôn có thể tự hào mà nói rằng: mình đã có một cuộc đời thật đẹp."],
+["p","Chào nhé, 2026."],
+["p","Cảm ơn vì đã đưa em đến bên anh."],
+["p","Thương em, hôm nay, ngày cuối cùng của năm cũ, và hy vọng là trong thật nhiều ngày tháng của những năm sau nữa."],
+["sign","Anh."]
+];
+const sceneIds=["entrance","letter-scene","memories","wishes","finale"];let current="entrance",locked=false,typingTimer=null,selected=[],soundOn=false,raf=null,particles=[];
+const $=id=>document.getElementById(id);
+function clearTyping(){if(typingTimer){clearTimeout(typingTimer);typingTimer=null}}
+function showLetter(full=false){clearTyping();const box=$("letterBody");box.innerHTML="";const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;let i=0;function add(){if(i>=LETTER.length)return;const [type,txt]=LETTER[i++];const el=document.createElement(type==="heart"?"div":"p");if(type==="heart")el.className="heartline";if(type==="sign")el.className="signature";el.textContent=txt;box.appendChild(el);$("readProgress").style.width=(i/LETTER.length*100)+"%";if(full||reduced){while(i<LETTER.length){const [t,s]=LETTER[i++],n=document.createElement(t==="heart"?"div":"p");if(t==="heart")n.className="heartline";if(t==="sign")n.className="signature";n.textContent=s;box.appendChild(n)}$("readProgress").style.width="100%";return}typingTimer=setTimeout(add,Math.min(240,24+txt.length*.35))}add()}
+function transition(next){if(locked||!sceneIds.includes(next)||next===current)return;locked=true;clearTyping();const old=$(current),incoming=$(next),burn=$("filmBurn");burn.classList.remove("go");void burn.offsetWidth;burn.classList.add("go");old.style.opacity="0";setTimeout(()=>{old.classList.remove("active");old.style.display="none";old.style.opacity="";incoming.style.display="flex";incoming.classList.add("active");current=next;if(next==="letter-scene"&&$("letterBody").children.length===0)showLetter(false);if(next==="finale")startFireworks();else stopFireworks();setTimeout(()=>{locked=false;const focus=incoming.querySelector("button,[tabindex]");if(focus)focus.focus({preventScroll:true})},CONFIG.TRANSITION_DURATION)},CONFIG.TRANSITION_DURATION/2)}
+function openEnvelope(){if(current!=="entrance"||locked)return;startMusic();$("envelope").classList.add("open");setTimeout(()=>transition("letter-scene"),500)}
+$("envelope").addEventListener("click",openEnvelope);$("openLetter").addEventListener("click",openEnvelope);$("skipIntro").addEventListener("click",()=>transition("letter-scene"));
+$("showAll").addEventListener("click",()=>showLetter(true));$("reread").addEventListener("click",()=>{showLetter(false);$("letter-scene").scrollTo?.(0,0);window.scrollTo({top:0,behavior:"smooth"})});$("toMemories").addEventListener("click",()=>transition("memories"));$("backLetter").addEventListener("click",()=>transition("letter-scene"));$("toWishes").addEventListener("click",()=>transition("wishes"));$("backMemories").addEventListener("click",()=>transition("memories"));
+function renderWishes(){$("wishCount").textContent=`Đã chọn ${selected.length} / ${CONFIG.MAX_SELECTED_WISHES} điều ước`;$("keepsakeList").textContent=selected.length?selected.join("　·　"):"Những điều em chọn sẽ được lưu giữ ở đây.";$("finalWishes").textContent=selected.length?selected.join("　·　"):"Bình an · Rực rỡ · Hạnh phúc";document.querySelectorAll(".wish").forEach(card=>{const on=selected.includes(card.dataset.id);card.classList.toggle("selected",on);card.setAttribute("aria-pressed",String(on))})}
+$("wishesGrid").addEventListener("click",e=>{const card=e.target.closest(".wish");if(!card)return;const id=card.dataset.id;if(selected.includes(id))selected=selected.filter(x=>x!==id);else if(selected.length<CONFIG.MAX_SELECTED_WISHES)selected.push(id);else{$("wishError").textContent="Em đã chọn đủ ba điều ước rồi. Hãy bỏ chọn một tấm thiệp nếu muốn thay đổi nhé.";return}$("wishError").textContent="";renderWishes()});
+$("sealWishes").addEventListener("click",()=>{if(!selected.length){$("wishError").textContent="Hãy chọn ít nhất một điều ước trước khi niêm phong nhé.";return}$("wishError").textContent="";transition("finale")});
+document.querySelectorAll(".frame").forEach(frame=>{const open=()=>{$("modalArt").innerHTML=frame.querySelector(".frame-art").innerHTML;$("modalCaption").textContent=frame.dataset.caption;$("frameModal").classList.add("open");$("closeModal").focus()};frame.addEventListener("click",open);frame.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open()}})});
+function closeModal(){$("frameModal").classList.remove("open")} $("closeModal").addEventListener("click",closeModal);$("frameModal").addEventListener("click",e=>{if(e.target===$("frameModal"))closeModal()});document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
+// Nhạc nền: đặt file in-love.mp3 cạnh file HTML.
+const backgroundMusic = $("backgroundMusic");
+backgroundMusic.volume = 0.35;
+async function startMusic(){
+  if(!backgroundMusic || !backgroundMusic.paused) return;
+  try {
+    await backgroundMusic.play();
+    soundOn = true;
+    $("soundToggle").textContent = "♫ Nhạc: Bật";
+    $("soundToggle").setAttribute("aria-pressed", "true");
+  } catch(error) {
+    soundOn = false;
+    $("soundToggle").textContent = "♫ Nhạc: Tắt";
+    console.warn("Không phát được in-love.mp3:", error);
+  }
+}
+function stopMusic(){
+  backgroundMusic.pause();
+  soundOn = false;
+  $("soundToggle").textContent = "♫ Nhạc: Tắt";
+  $("soundToggle").setAttribute("aria-pressed", "false");
+}
+$("soundToggle").addEventListener("click", () => {
+  if(backgroundMusic.paused) startMusic();
+  else stopMusic();
+});
+backgroundMusic.addEventListener("error", () => {
+  $("soundToggle").title = "Không tìm thấy in-love.mp3 hoặc định dạng không được hỗ trợ.";
+});
+$("restart").addEventListener("click",()=>{stopFireworks();clearTyping();selected=[];renderWishes();$("envelope").classList.remove("open");$("letterBody").innerHTML="";$("readProgress").style.width="0%";transition("entrance")});
+$("reviewWishes").addEventListener("click",()=>transition("wishes"));
+let resizeTimer=0;function startFireworks(){const c=$("fireworks"),ctx=c.getContext("2d");if(!ctx)return;stopFireworks();const resize=()=>{const d=Math.min(devicePixelRatio||1,1.5);c.width=Math.floor(c.clientWidth*d);c.height=Math.floor(c.clientHeight*d);ctx.setTransform(d,0,0,d,0,0)};resize();window.addEventListener("resize",resize);particles=[];const count=innerWidth<600?45:90;for(let i=0;i<count;i++)particles.push({x:Math.random()*c.clientWidth,y:Math.random()*c.clientHeight,vx:(Math.random()-.5)*.6,vy:-.25-Math.random()*.8,r:Math.random()*1.8+.5,a:Math.random()*Math.PI*2});let last=0;function draw(t){if(current!=="finale")return;if(t-last>28){ctx.clearRect(0,0,c.clientWidth,c.clientHeight);for(const p of particles){p.x+=p.vx;p.y+=p.vy;if(p.y<-5){p.y=c.clientHeight+5;p.x=Math.random()*c.clientWidth}ctx.globalAlpha=.25+Math.abs(Math.sin(t/900+p.a))*.55;ctx.fillStyle="#e5c47e";ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;last=t}raf=requestAnimationFrame(draw)}raf=requestAnimationFrame(draw);c._resize=resize}
+function stopFireworks(){if(raf!==null){cancelAnimationFrame(raf);raf=null}const c=$("fireworks");if(c&&c._resize)window.removeEventListener("resize",c._resize)}
+document.addEventListener("visibilitychange",()=>{if(document.hidden)stopFireworks();else if(current==="finale")startFireworks()});
+renderWishes();
+</script>
+<audio id="backgroundMusic" loop preload="none"><source src="in-love.mp3" type="audio/mpeg"></audio>
+</body>
+</html>
